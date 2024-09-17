@@ -24,13 +24,13 @@ Komentotulkissa, PowerShell-skripteissä ja Linux-terminaalissa käytetään ohj
 | Symboli | Suomi | Englanti | Käyttötarkoitus |
 |---|---|---|---|
 &#124; | putki(tus) | pipe(line) | komennon tulosten ohjaaminen seuraavalle komennolle
-> | uudelleen ohjaus | redirect | komennon tulosten ohjaaminen tiedostoon
-< | tiedoston luku | read | komennon syötteen lukeminen tiedostosta (ei toimi kaikkien komentojen yhteydessä)
-. | nykyinen hakemisto | current directory | vittataan siihen hakemistoon, jossa ollaan. Tarvitaan esim. `.ps1`-tiedostojen ajamiseen, esim. `.\Activate.ps1`
-.. | isäntähakemisto | parent directory | käytetään siirryttäessä ylemmän tason hakmeistoon `cd ..`
-~ | kotihakemisto | home directory | Windows: käyttäjän profiilipolku, Linux käyttäjän Home-kansio
-$ | dollari | dollar | muuttujan tunniste, esim.  `$FileName`
-& | et-merkki | and sign | ulkoisten ohjelmien suoritus, esim. `& Notepad.exe`
+`>` | uudelleen ohjaus | redirect | komennon tulosten ohjaaminen tiedostoon
+`<` | tiedoston luku | read | komennon syötteen lukeminen tiedostosta (ei toimi kaikkien komentojen yhteydessä)
+`.` | nykyinen hakemisto | current directory | vittataan siihen hakemistoon, jossa ollaan. Tarvitaan esim. `.ps1`-tiedostojen ajamiseen, esim. `.\Activate.ps1`
+`..` | isäntähakemisto | parent directory | käytetään siirryttäessä ylemmän tason hakmeistoon `cd ..`
+`~` | kotihakemisto | home directory | Windows: käyttäjän profiilipolku, Linux käyttäjän Home-kansio
+`$` | dollari | dollar | muuttujan tunniste, esim.  `$FileName`
+`&` | et-merkki | and sign | ulkoisten ohjelmien suoritus, esim. `& Notepad.exe`
 
 
 Tarkempia ohjeita PowerShell-skriptien kirjoittamisesta löytyy https://github.com/MikaVainio/Powershell/wiki 
